@@ -1,4 +1,5 @@
 name = "registra-plus"
+workers_dev = true
 main = "src/worker.mjs"
 compatibility_date = "2026-12-15"
 [assets]
@@ -10,4 +11,4 @@ binding = "DB"
 database_name = "registra-plus"
 database_id = "df1b5ead-e58c-4b4e-9e9a-39ffd8155267"
 [vars]
-GOOGLE_CLIENT_ID = ""
+GOOGLE_CLIENT_ID = "612889284721-r9o3he79ila495gm1hs23q3f7me40qk5.apps.googleusercontent.com"
