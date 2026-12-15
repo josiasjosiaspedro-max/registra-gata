@@ -8,6 +8,6 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "registra-plus"
-database_id = "SUBSTITUA_PELO_ID_D1"
+database_id = "df1b5ead-e58c-4b4e-9e9a-39ffd8155267"
 [vars]
 GOOGLE_CLIENT_ID = ""
